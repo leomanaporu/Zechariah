@@ -59,6 +59,18 @@
     .time-card b { display: block; color: var(--mauve); font: 500 clamp(1.55rem,6vw,2.5rem)/1.2 var(--serif); font-variant-numeric: tabular-nums; }
     .time-card small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; letter-spacing: .13em; text-transform: uppercase; }
     .countdown-message { min-height: 28px; margin: 22px 0 0; color: var(--rose-dark); font: italic 500 19px var(--serif); }
+    .details-section { padding-top: 44px; padding-bottom: 54px; }
+    .details-grid { display: grid; grid-template-columns: 1fr; gap: 14px; max-width: 620px; margin: 24px auto 0; }
+    .detail-card { padding: 22px 18px; border: 1px solid rgba(212,175,55,.65); border-radius: 16px; background: rgba(255,255,255,.78); box-shadow: 0 8px 24px rgba(109,67,90,.07); backdrop-filter: blur(8px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+    .detail-label { color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
+    .detail-value { color: var(--mauve); font: 600 18px/1.35 var(--serif); }
+    .dress-swatches { display: inline-flex; align-items: center; gap: 7px; margin-top: 2px; }
+    .swatch { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(109,67,90,.28); display: inline-block; }
+    .swatch-white { background: #ffffff; }
+    .swatch-pink { background: #f5c3d1; }
+    @media (min-width: 560px) {
+      .details-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    }
     .welcome-wrap { padding-top: 50px; }
     .stationery { position: relative; max-width: 590px; margin: 0 auto; padding: 36px 24px 34px; background: linear-gradient(135deg,#fff5f5,#fffafa); border: 1px solid rgba(212,175,55,.58); border-radius: 18px; box-shadow: var(--shadow); }
     .stationery:before { content: ''; position: absolute; inset: 8px; border: 1px dashed rgba(212,140,156,.48); border-radius: 12px; pointer-events: none; }
@@ -151,6 +163,29 @@
           <div class="time-card"><b id="s">00</b><small>Seconds</small></div>
         </div>
         <p class="countdown-message" id="countdown-message" aria-live="polite">Today is the big day!</p>
+      </section>
+
+      <section class="section details-section reveal" aria-labelledby="details-title">
+        <h2 class="section-title" id="details-title">Event Details</h2>
+        <p class="section-subtitle">Everything you need to know for our celebration</p>
+        <div class="details-grid">
+          <div class="detail-card">
+            <span class="detail-label">Event Time</span>
+            <strong class="detail-value">1:00 PM</strong>
+          </div>
+          <div class="detail-card">
+            <span class="detail-label">Dress Code</span>
+            <strong class="detail-value">White &amp; Pink</strong>
+            <span class="dress-swatches" aria-hidden="true">
+              <span class="swatch swatch-white"></span>
+              <span class="swatch swatch-pink"></span>
+            </span>
+          </div>
+          <div class="detail-card">
+            <span class="detail-label">Event Place</span>
+            <strong class="detail-value">Manalaysay Residence</strong>
+          </div>
+        </div>
       </section>
 
       <section class="section welcome-wrap reveal">
