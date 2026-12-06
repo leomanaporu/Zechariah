@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fffdf9">
+  <meta name="description" content="A pretty-in-pink invitation to celebrate Zechariah Brielle M. Gatdula's first birthday.">
+  <title>You’re invited – Zechariah’s 1st birthday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #fffdf9;
+      --blush: #fadadd;
+      --pale: #fff3f3;
+      --rose: #d48c9c;
+      --rose-dark: #bd7185;
+      --mauve: #6d435a;
+      --gold: #d4af37;
+      --ink: #654454;
+      --muted: #987888;
+      --serif: 'Playfair Display', Georgia, serif;
+      --script: 'Great Vibes', cursive;
+      --sans: 'Montserrat', Arial, sans-serif;
+      --shadow: 0 14px 38px rgba(109, 67, 90, .10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 18px; }
+    body {
+      margin: 0; color: var(--ink); background:
+        radial-gradient(ellipse at 5% 12%, rgba(250,218,221,.55), transparent 28rem),
+        radial-gradient(ellipse at 96% 44%, rgba(250,218,221,.45), transparent 26rem), var(--cream);
+      font: 400 15px/1.8 var(--sans); text-align: center; overflow-x: hidden;
+    }
+    a { color: inherit; }
+    button, input, select, textarea { font: inherit; }
+    .page { width: min(100%, 760px); margin: 0 auto; overflow: hidden; background: rgba(255,253,249,.72); box-shadow: 0 0 70px rgba(109,67,90,.045); }
+    .section { position: relative; padding: 76px clamp(20px, 6vw, 54px); }
+    .eyebrow { color: var(--rose-dark); font: italic 500 13px/1.5 var(--serif); letter-spacing: .18em; text-transform: uppercase; }
+    .script { font-family: var(--script); font-weight: 400; }
+    .bow { display: block; width: 86px; height: auto; margin: 0 auto 12px; filter: drop-shadow(0 5px 5px rgba(189,113,133,.12)); }
+    .hero { padding: 34px 22px 68px; position: relative; }
+    .hero:before, .hero:after { content: '✧'; position: absolute; color: var(--gold); font-size: 26px; opacity: .72; }
+    .hero:before { top: 140px; left: 8%; } .hero:after { top: 220px; right: 8%; }
+    .invited { margin: 0 0 20px; color: var(--mauve); font: 400 clamp(3.2rem, 12vw, 5.2rem)/.95 var(--script); }
+    .main-photo { width: min(88%, 520px); min-height: 260px; aspect-ratio: 1/1; margin: 0 auto; background: linear-gradient(145deg,#f8dce1,#f1c5d0); display: grid; place-items: center; color: #fff; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; position: relative; overflow: hidden; box-shadow: var(--shadow); }
+    .main-photo span { border: 1px solid rgba(255,255,255,.8); padding: 8px 16px; border-radius: 30px; background: rgba(109,67,90,.12); }
+    .hero-name { margin: 32px auto 0; max-width: 650px; color: var(--mauve); font: 400 clamp(2.8rem, 10vw, 4.7rem)/.98 var(--script); text-wrap: balance; }
+    .turning { margin: 8px 0 0; font: italic 500 clamp(1.2rem,4vw,1.55rem) var(--serif); color: var(--rose-dark); letter-spacing: .06em; }
+    .date-line { margin: 22px 0 0; color: var(--mauve); font: 500 16px var(--serif); letter-spacing: .1em; }
+    .ornament { display: flex; align-items: center; gap: 14px; justify-content: center; color: var(--gold); margin: 26px auto 0; max-width: 250px; }
+    .ornament:before,.ornament:after { content: ''; height: 1px; flex: 1; background: linear-gradient(90deg,transparent,var(--gold),transparent); }
+    .section-title { margin: 0 0 14px; color: var(--mauve); font: 400 clamp(2.2rem,8vw,3.4rem)/1.1 var(--script); }
+    .section-subtitle { margin: 0 auto 28px; max-width: 470px; color: var(--muted); font: italic 15px/1.8 var(--serif); }
+    .countdown-section { padding-top: 54px; }
+    .countdown { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 10px; max-width: 550px; margin: 28px auto 0; }
+    .time-card { padding: 17px 5px 14px; border: 1px solid rgba(212,175,55,.75); border-radius: 15px; background: rgba(255,255,255,.72); box-shadow: 0 8px 24px rgba(109,67,90,.07); backdrop-filter: blur(8px); }
+    .time-card b { display: block; color: var(--mauve); font: 500 clamp(1.55rem,6vw,2.5rem)/1.2 var(--serif); font-variant-numeric: tabular-nums; }
+    .time-card small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; letter-spacing: .13em; text-transform: uppercase; }
+    .countdown-message { min-height: 28px; margin: 22px 0 0; color: var(--rose-dark); font: italic 500 19px var(--serif); }
+    .welcome-wrap { padding-top: 50px; }
+    .stationery { position: relative; max-width: 590px; margin: 0 auto; padding: 36px 24px 34px; background: linear-gradient(135deg,#fff5f5,#fffafa); border: 1px solid rgba(212,175,55,.58); border-radius: 18px; box-shadow: var(--shadow); }
+    .stationery:before { content: ''; position: absolute; inset: 8px; border: 1px dashed rgba(212,140,156,.48); border-radius: 12px; pointer-events: none; }
+    .stationery .section-title { margin-bottom: 8px; }
+    .stationery p { position: relative; margin: 0 auto; max-width: 440px; }
+    .stationery strong { color: var(--mauve); font: 600 17px var(--serif); }
+    .gallery-section { padding-top: 62px; }
+    .gallery { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px 18px; align-items: center; padding: 8px 10px 0; }
+    .polaroid { position: relative; padding: 9px 9px 30px; background: #fff; border: 1px solid #f0e7e4; box-shadow: 0 8px 20px rgba(81,52,67,.13); transform: rotate(var(--tilt,0deg)); transition: transform .28s ease, box-shadow .28s ease; cursor: zoom-in; }
+    .polaroid:nth-child(1) { grid-column: 1/-1; width: 76%; justify-self: center; --tilt: -2deg; }
+    .polaroid:nth-child(2) { --tilt: 2.5deg; } .polaroid:nth-child(3) { --tilt: -2deg; }
+    .polaroid:nth-child(4) { --tilt: 1.5deg; } .polaroid:nth-child(5) { --tilt: -2.5deg; }
+    .polaroid:nth-child(6) { --tilt: 2deg; } .polaroid:nth-child(7) { --tilt: -1deg; }
+    .polaroid:hover,.polaroid:focus-visible { transform: rotate(0) scale(1.035); box-shadow: 0 15px 30px rgba(81,52,67,.2); z-index: 2; outline: none; }
+    .photo { position: relative; display: grid; place-items: center; width: 100%; min-height: 150px; aspect-ratio: 3/4; background: linear-gradient(145deg,#f9e2e5,#f1cbd4); color: #fff; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; overflow: hidden; }
+    .polaroid:nth-child(1) .photo { aspect-ratio: 3/4; min-height: 170px; }
+    .polaroid:nth-child(4) .photo,.polaroid:nth-child(7) .photo { aspect-ratio: 1/1; }
+    .photo img,.main-photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+    .main-photo img { object-position: 50% 50%; }
+    .polaroid:nth-child(1) .photo img { object-position: 50% 35%; }
+    .caption { position: absolute; bottom: 4px; left: 4px; right: 4px; color: #9d7886; font: italic 13px var(--serif); }
+    .rsvp-section { padding: 62px 22px 76px; background: linear-gradient(180deg,rgba(250,218,221,.18),rgba(250,218,221,.52)); border-top: 1px solid rgba(212,175,55,.35); }
+    .rsvp-section:before { content: ''; position: absolute; inset: 9px; border: 1px dotted rgba(212,140,156,.55); pointer-events: none; }
+    .rsvp-button { display: inline-block; margin-top: 12px; padding: 16px 30px; border: 1px solid rgba(255,255,255,.9); border-radius: 999px; color: #fff; background: linear-gradient(135deg,#d99aa9,#c77f93); box-shadow: 0 8px 22px rgba(189,113,133,.28), inset 0 1px 0 rgba(255,255,255,.55); text-decoration: none; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; animation: satinPulse 2.8s ease-in-out infinite; transition: transform .2s, box-shadow .2s; }
+    .rsvp-button:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(189,113,133,.35); }
+    @keyframes satinPulse { 0%,100% { box-shadow: 0 8px 22px rgba(189,113,133,.23), inset 0 1px 0 rgba(255,255,255,.55); } 50% { box-shadow: 0 9px 28px rgba(189,113,133,.38), 0 0 0 7px rgba(212,140,156,.10), inset 0 1px 0 rgba(255,255,255,.55); } }
+    .footer { padding: 24px 20px 32px; color: #a27e8d; font: italic 14px var(--serif); }
+    .footer span { color: var(--rose-dark); }
+    .lightbox { position: fixed; inset: 0; z-index: 20; display: none; place-items: center; padding: 22px; background: rgba(48,28,40,.88); }
+    .lightbox.open { display: grid; }
+    .lightbox-inner { position: relative; width: min(92vw,620px); max-height: 88vh; padding: 12px 12px 38px; background: white; box-shadow: 0 20px 60px rgba(0,0,0,.3); }
+    .lightbox-content { min-height: 250px; max-height: 75vh; display: grid; place-items: center; overflow: auto; background: #f7dce2; color: #fff; }
+    .lightbox-content img { max-width: 100%; max-height: 75vh; object-fit: contain; }
+    .lightbox-caption { position: absolute; bottom: 5px; left: 0; right: 0; color: var(--muted); font: italic 13px var(--serif); }
+    .lightbox-close { position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: white; color: var(--mauve); font-size: 22px; cursor: pointer; }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @media (min-width: 620px) {
+      .gallery { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 30px 22px; }
+      .polaroid:nth-child(1) { grid-column: auto; width: 100%; --tilt: -2deg; }
+      .polaroid:nth-child(2) { transform: translateY(18px) rotate(2.5deg); }
+      .polaroid:nth-child(3) { transform: translateY(-8px) rotate(-2deg); }
+      .polaroid:nth-child(4) { transform: translateY(12px) rotate(1.5deg); }
+      .polaroid:nth-child(5) { transform: translateY(-10px) rotate(-2.5deg); }
+      .polaroid:nth-child(6) { transform: translateY(18px) rotate(2deg); }
+      .polaroid:nth-child(7) { transform: translateY(-5px) rotate(-1deg); }
+      .polaroid:hover,.polaroid:focus-visible { transform: translateY(0) rotate(0) scale(1.035); }
+    }
+    @media (max-width: 380px) {
+      .section { padding-left: 16px; padding-right: 16px; }
+      .countdown { gap: 6px; }
+      .time-card { padding: 13px 2px 11px; }
+      .time-card small { font-size: 8px; letter-spacing: .08em; }
+      .main-photo { min-height: 200px; }
+      .photo { min-height: 125px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <svg class="bow" viewBox="0 0 120 72" aria-hidden="true">
+        <path d="M60 36C42 4 6 8 8 33c2 26 36 24 52 3z" fill="#f5c3d1" stroke="#d4af37" stroke-width="1"/>
+        <path d="M60 36C78 4 114 8 112 33c-2 26-36 24-52 3z" fill="#f5c3d1" stroke="#d4af37" stroke-width="1"/>
+        <path d="M52 34C40 20 24 18 18 28M52 38C40 48 26 48 20 40M68 34c12-14 28-16 34-6M68 38c12 10 26 10 32 2" fill="none" stroke="#e8a1b6" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M56 43 43 68l12-5 4 7zM64 43 77 68l-12-5-4 7z" fill="#eeaabf" stroke="#d4af37" stroke-width=".7"/>
+        <rect x="52" y="26" width="16" height="20" rx="6" fill="#bd7185" stroke="#d4af37" stroke-width="1"/>
+      </svg>
+      <p class="eyebrow">A little celebration, a lifetime of love</p>
+      <h1 class="invited">You are invited!</h1>
+      <div class="main-photo"><img src="converted_image.jpg" alt="Zechariah Brielle"></div>
+      <h2 class="hero-name">Zechariah Brielle M. Gatdula</h2>
+      <p class="turning">is turning ONE!</p>
+      <p class="date-line">December 13, 2026</p>
+      <div class="ornament" aria-hidden="true">✧ ♡ ✧</div>
+    </header>
+
+    <main>
+      <section class="section countdown-section reveal" aria-labelledby="countdown-title">
+        <h2 class="section-title" id="countdown-title">Until the big day</h2>
+        <p class="section-subtitle">Counting every little moment worth celebrating</p>
+        <div class="countdown" role="timer" aria-label="Countdown to December 13, 2026, Philippines time">
+          <div class="time-card"><b id="d">00</b><small>Days</small></div>
+          <div class="time-card"><b id="h">00</b><small>Hours</small></div>
+          <div class="time-card"><b id="m">00</b><small>Minutes</small></div>
+          <div class="time-card"><b id="s">00</b><small>Seconds</small></div>
+        </div>
+        <p class="countdown-message" id="countdown-message" aria-live="polite">Today is the big day!</p>
+      </section>
+
+      <section class="section welcome-wrap reveal">
+        <div class="stationery">
+          <svg class="bow" viewBox="0 0 120 72" aria-hidden="true">
+            <path d="M60 36C42 4 6 8 8 33c2 26 36 24 52 3zM60 36C78 4 114 8 112 33c-2 26-36 24-52 3z" fill="#f5c3d1" stroke="#d4af37" stroke-width="1"/>
+            <rect x="52" y="26" width="16" height="20" rx="6" fill="#bd7185"/>
+            <path d="M56 43 43 68l12-5 4 7zM64 43 77 68l-12-5-4 7z" fill="#eeaabf"/>
+          </svg>
+          <h2 class="section-title">Just One, Have Fun</h2>
+          <p><strong>Our little coquette turns ONE!</strong><br>Happy 1st Birthday, baby girl! One year of love, giggles &amp; bows.</p>
+        </div>
+      </section>
+
+      <section class="section gallery-section reveal">
+        <h2 class="section-title">A little gallery of love</h2>
+        <p class="section-subtitle">Sweet little moments, captured forever</p>
+        <div class="gallery" aria-label="Photo gallery">
+          <button class="polaroid" type="button" aria-label="Enlarge Photo 1"><span class="photo"><img src="photo_1.jpg" alt="Our little sunshine"></span><span class="caption">Our little sunshine</span></button>
+          <button class="polaroid" type="button" aria-label="Enlarge Photo 2"><span class="photo"><img src="photo_2.jpg" alt="Sweet moments"></span><span class="caption">Sweet moments</span></button>
+          <button class="polaroid" type="button" aria-label="Enlarge Photo 3"><span class="photo"><img src="photo_3.jpg" alt="Little giggles"></span><span class="caption">Little giggles</span></button>
+          <button class="polaroid" type="button" aria-label="Enlarge Photo 4"><span class="photo"><img src="photo_6.jpg" alt="So loved"></span><span class="caption">So loved</span></button>
+          <button class="polaroid" type="button" aria-label="Enlarge Photo 5"><span class="photo"><img src="photo_5.jpg" alt="Precious days"></span><span class="caption">Precious days</span></button>
+          <button class="polaroid" type="button" aria-label="Enlarge Photo 6"><span class="photo"><img src="photo_4.jpg" alt="All smiles"></span><span class="caption">All smiles</span></button>
+          <button class="polaroid" type="button" aria-label="Enlarge Photo 7"><span class="photo"><img src="photo_7.jpg" alt="Our birthday girl"></span><span class="caption">Our birthday girl</span></button>
+          <button class="polaroid" type="button" aria-label="Enlarge Photo 8"><span class="photo"><img src="photo_8.jpg" alt="Forever cherished"></span><span class="caption">Forever cherished</span></button>
+        </div>
+      </section>
+
+      <section class="section rsvp-section reveal">
+        <svg class="bow" viewBox="0 0 120 72" aria-hidden="true">
+          <path d="M60 36C42 4 6 8 8 33c2 26 36 24 52 3zM60 36C78 4 114 8 112 33c-2 26-36 24-52 3z" fill="#f5c3d1" stroke="#d4af37" stroke-width="1"/>
+          <rect x="52" y="26" width="16" height="20" rx="6" fill="#bd7185"/>
+          <path d="M56 43 43 68l12-5 4 7zM64 43 77 68l-12-5-4 7z" fill="#eeaabf"/>
+        </svg>
+        <h2 class="section-title">Will you join us?</h2>
+        <p class="section-subtitle">Your presence would make our little celebration even sweeter.</p>
+        <a class="rsvp-button" href="https://docs.google.com/forms/d/e/1FAIpQLSc9f0d7Xnz4WjFD95S1paF7pJnZMrdotSUJLtH1XypYiR5ywg/viewform" target="_blank" rel="noopener noreferrer">Are you Coming? Click Me!</a>
+      </section>
+    </main>
+    <footer class="footer">With love, for <span>Zechariah Brielle</span> ♡</footer>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" type="button" aria-label="Close photo preview">×</button>
+      <div class="lightbox-content" id="lightbox-content">Photo preview</div>
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const eventDate = new Date('2026-12-13T00:00:00+08:00');
+      const fields = {
+        d: document.getElementById('d'),
+        h: document.getElementById('h'),
+        m: document.getElementById('m'),
+        s: document.getElementById('s')
+      };
+      const message = document.getElementById('countdown-message');
+      const pad = value => String(value).padStart(2, '0');
+      function updateCountdown() {
+        const remaining = eventDate.getTime() - Date.now();
+        if (remaining <= 0) {
+          Object.values(fields).forEach(node => node.textContent = '00');
+          message.textContent = 'The big day is here! Let’s celebrate!';
+          return;
+        }
+        fields.d.textContent = pad(Math.floor(remaining / 86400000));
+        fields.h.textContent = pad(Math.floor((remaining % 86400000) / 3600000));
+        fields.m.textContent = pad(Math.floor((remaining % 3600000) / 60000));
+        fields.s.textContent = pad(Math.floor((remaining % 60000) / 1000));
+        message.textContent = 'A little more time until the celebration…';
+      }
+      updateCountdown();
+      const countdownInterval = window.setInterval(() => {
+        updateCountdown();
+        if (eventDate.getTime() <= Date.now()) window.clearInterval(countdownInterval);
+      }, 1000);
+
+      // Scroll reveal, with a graceful fallback for browsers without IntersectionObserver.
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealItems.forEach(item => observer.observe(item));
+      } else {
+        revealItems.forEach(item => item.classList.add('visible'));
+      }
+
+      // Polaroid lightbox. When you replace a placeholder with an image, the same image opens here.
+      const lightbox = document.getElementById('lightbox');
+      const lightboxContent = document.getElementById('lightbox-content');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const closeButton = lightbox.querySelector('.lightbox-close');
+      let lastFocused = null;
+      document.querySelectorAll('.polaroid').forEach(card => {
+        card.addEventListener('click', () => {
+          const photo = card.querySelector('.photo');
+          const image = photo.querySelector('img');
+          lightboxContent.replaceChildren();
+          if (image) {
+            const clone = image.cloneNode(true);
+            lightboxContent.appendChild(clone);
+          } else {
+            lightboxContent.textContent = photo.textContent.trim();
+          }
+          lightboxCaption.textContent = card.querySelector('.caption')?.textContent || '';
+          lastFocused = card;
+          lightbox.classList.add('open');
+          closeButton.focus();
+        });
+      });
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        if (lastFocused) lastFocused.focus();
+      }
+      closeButton.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', event => { if (event.target === lightbox) closeLightbox(); });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+      });
+    })();
+  </script>
+</body>
+</html>
