@@ -34,7 +34,12 @@ const server = http.createServer((request, response) => {
     return;
   }
 
-  const relativePath = pathname === '/' ? 'index.html' : pathname.replace(/^\/+/, '');
+  const routes = {
+    '/': 'index.html',
+    '/ninong-at-ninang': 'ninong-at-ninang.html'
+  };
+  const normalizedPath = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+  const relativePath = routes[normalizedPath.toLowerCase()] || pathname.replace(/^\/+/, '');
   const filePath = path.resolve(rootDir, relativePath);
 
   if (filePath !== rootDir && !filePath.startsWith(rootDir + path.sep)) {
